@@ -1,0 +1,3087 @@
+HASTA BAHADUR DANGAR — FULL PROFESSIONAL WEBSITE MASTER PROMPT
+Create a complete, professional, modern, fast, secure, SEO-optimized and fully responsive personal/public information website under the official name:
+हस्तबहादुर डाँगर
+Hasta Bahadur Dangar
+The website must be production-ready, not a demo, template, mockup, or incomplete prototype.
+1. WEBSITE IDENTITY
+Website Name: हस्तबहादुर डाँगर
+English Name: Hasta Bahadur Dangar
+The website must consistently use the correct name हस्तबहादुर डाँगर everywhere.
+Do not use incorrect copied names, placeholder names, random names, demo names, or duplicated names.
+Design style:
+Premium
+Professional
+Clean
+Modern
+Trustworthy
+Fast
+Mobile-first
+Responsive on mobile, tablet and desktop
+Nepali + English language support
+Easy navigation
+SEO friendly
+2. MAIN WEBSITE PAGES
+Create all of the following:
+Home
+About Hasta Bahadur Dangar
+Biography
+Profile
+Works
+Projects
+Articles
+News & Updates
+Blog
+Documents
+Publications
+Videos
+Photos / Gallery
+Education
+Courses
+Resources
+Downloads
+Events
+Achievements
+Contact
+Search
+Privacy Policy
+Terms & Conditions
+Disclaimer
+Cookie Policy
+Sitemap
+404 Error Page
+3. HOME PAGE
+Create a premium homepage containing:
+Header
+Logo/name
+Navigation menu
+Hero section
+Profile introduction
+Short biography
+Featured works
+Latest articles
+Latest news
+Featured documents
+Latest videos
+Photo gallery
+Important links
+Social media links
+Contact section
+Footer
+Hero section should contain:
+हस्तबहादुर डाँगर
+Professional introduction and a clean call-to-action.
+Buttons:
+मेरो परिचय
+मेरा कार्यहरू
+लेखहरू हेर्नुहोस्
+सम्पर्क गर्नुहोस्
+4. ABOUT SECTION
+Create a complete About page with:
+Profile
+Biography
+Background
+Education
+Experience
+Skills
+Works
+Achievements
+Interests
+Social links
+Use a professional timeline layout where appropriate.
+5. CONTENT MANAGEMENT SYSTEM
+Build a complete CMS/Admin Dashboard.
+Admin must be able to:
+Login
+Logout
+Change password
+Add article
+Edit article
+Delete article
+Publish article
+Save draft
+Schedule content
+Add news
+Add documents
+Upload files
+Upload images
+Upload videos
+Create categories
+Create tags
+Manage users
+Manage comments
+Manage menus
+Manage homepage
+Manage SEO
+Manage advertisements
+Manage contact messages
+The dashboard must be easy to use from both mobile and desktop.
+6. 5,000+ CONTENT / INDEX SYSTEM
+The website must support at least:
+5,000+ individual content pages/entries
+Do NOT create an unnecessarily inefficient system consisting of thousands of manually duplicated HTML templates.
+Use a proper database/CMS architecture.
+Each content item should have:
+Unique ID
+Title
+Slug
+Description
+Main content
+Featured image
+Category
+Tags
+Author
+Publish date
+Update date
+SEO title
+SEO description
+SEO keywords
+Canonical URL
+Social sharing image
+Example URLs:
+/article/example-title
+/news/example-news
+/document/example-document
+/video/example-video
+/project/example-project
+The system must be scalable beyond 5,000 entries.
+7. SEARCH SYSTEM
+Create a powerful site-wide search.
+Search should find:
+Articles
+News
+Documents
+Videos
+Projects
+Pages
+Courses
+Resources
+Include:
+Search box
+Search results
+Categories
+Filters
+Pagination
+Relevant results
+Fast search
+8. CATEGORY SYSTEM
+Create unlimited categories.
+Example:
+Biography
+Education
+Technology
+Society
+News
+Documents
+Projects
+Articles
+Videos
+Resources
+Admin must be able to create, edit and delete categories.
+9. DOCUMENT SYSTEM
+Create a dedicated Documents section.
+Each document can contain:
+Title
+Description
+Thumbnail
+File
+File type
+File size
+Date
+Category
+Download button
+View button
+Support common formats such as:
+PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, JPG, PNG and TXT.
+10. VIDEO SYSTEM
+Create a professional video section.
+Support:
+YouTube videos
+Embedded videos
+Video thumbnails
+Video title
+Description
+Categories
+Search
+Related videos
+11. PHOTO GALLERY
+Create:
+Albums
+Categories
+Image upload
+Image captions
+Lightbox
+Responsive gallery
+Lazy loading
+12. BLOG / ARTICLE SYSTEM
+Each article must have:
+SEO-friendly URL
+Title
+Featured image
+Author
+Date
+Reading time
+Content
+Category
+Tags
+Related posts
+Social share buttons
+Previous/next article
+Comments if enabled
+13. SEO
+Implement complete technical SEO.
+Include:
+SEO-friendly URLs
+Meta title
+Meta description
+Open Graph
+Twitter/X Card
+Canonical URLs
+XML sitemap
+Robots.txt
+Breadcrumbs
+Schema.org structured data
+Article schema
+Person schema
+Website schema
+Organization schema where applicable
+Image alt text
+Internal linking
+Pagination SEO
+Search engine friendly HTML
+Every published page must have editable SEO settings from Admin.
+14. GOOGLE SEARCH
+Prepare the website for:
+Google Search Console
+Google Analytics
+Sitemap submission
+Search indexing
+Search appearance optimization
+Do not claim guaranteed Google ranking.
+15. GOOGLE ADSENSE / ADVERTISEMENT SYSTEM
+Create an advertisement-ready architecture.
+Admin should be able to manage ad locations such as:
+Header
+Homepage
+Between article paragraphs
+Sidebar
+Before article
+After article
+Footer
+Mobile ad area
+Allow admin to insert advertisement/AdSense code without editing the main website source code.
+Do not place excessive or intrusive advertisements.
+Include required legal pages before applying for advertising programs.
+16. SPEED & PERFORMANCE
+Optimize for:
+Fast loading
+Image compression
+Lazy loading
+Browser caching
+Minified CSS/JS where appropriate
+Optimized database queries
+Responsive images
+CDN-ready architecture
+Target excellent Core Web Vitals.
+17. MOBILE DESIGN
+The website must work perfectly on:
+Android phones
+iPhones
+Tablets
+Laptops
+Desktop computers
+Mobile navigation must use a clean hamburger menu.
+All buttons and forms must be touch-friendly.
+18. LANGUAGE
+Provide:
+नेपाली
+and
+English
+language support.
+Add a visible language switcher:
+नेपाली | English
+The system should be structured so additional languages can be added later.
+19. CONTACT PAGE
+Create a professional contact page containing:
+Name
+Email
+Phone
+Subject
+Message
+Submit button
+Add spam protection and validation.
+Messages must appear inside the Admin Dashboard.
+Do not expose private personal information unnecessarily.
+20. SOCIAL MEDIA
+Create social media integration areas for platforms such as:
+YouTube
+Facebook
+TikTok
+Instagram
+X
+LinkedIn
+Admin must be able to add/edit/remove social links.
+21. SECURITY
+Implement:
+Secure authentication
+Password hashing
+Session security
+CSRF protection where applicable
+Input validation
+File upload validation
+XSS protection
+SQL injection protection
+Rate limiting
+Admin route protection
+Secure environment variables
+Regular backup capability
+Never expose database passwords or API keys in frontend code.
+22. ADMIN DASHBOARD
+Create a professional dashboard with:
+Dashboard
+Total articles
+Total pages
+Total documents
+Total videos
+Total users
+Total views
+Recent activity
+Content
+Articles
+News
+Pages
+Documents
+Videos
+Projects
+Courses
+Gallery
+Management
+Categories
+Tags
+Users
+Comments
+Menus
+Advertisements
+SEO
+Settings
+System
+Backup
+Security
+Analytics
+Site settings
+23. DATABASE
+Use a scalable database architecture.
+Do not store thousands of pages as duplicated hard-coded source files.
+Create appropriate tables/collections for:
+Users
+Pages
+Articles
+News
+Documents
+Videos
+Projects
+Categories
+Tags
+Media
+Comments
+Menus
+Settings
+Advertisements
+SEO metadata
+Use indexes on frequently searched fields.
+24. URL STRUCTURE
+Use clean URLs.
+Examples:
+/
+/about
+/biography
+/articles
+/articles/example-title
+/news
+/news/example-title
+/documents
+/documents/example-document
+/videos
+/videos/example-video
+/projects
+/projects/example-project
+/contact
+Avoid unnecessary query strings wherever possible.
+25. HOMEPAGE FOOTER
+Footer must contain:
+हस्तबहादुर डाँगर
+Short description.
+Links:
+About
+Articles
+Documents
+Videos
+Projects
+Contact
+Privacy Policy
+Terms
+Disclaimer
+Copyright:
+© 2026 Hasta Bahadur Dangar. All Rights Reserved.
+26. DESIGN
+Use a premium professional visual system.
+Requirements:
+Clean typography
+Good spacing
+Professional cards
+Smooth but lightweight animations
+Clear buttons
+Accessible contrast
+Modern navigation
+Professional footer
+No unnecessary visual clutter
+Do not use fake statistics, fake testimonials, fake awards or fabricated biography information.
+27. CONTENT RULE
+Do not invent personal information about Hasta Bahadur Dangar.
+Use editable placeholders where real information is not provided.
+Admin must be able to replace all placeholder content.
+28. ERROR & EMPTY STATES
+Create professional:
+404 page
+500 page
+Empty search results
+Empty category
+File-not-found message
+Invalid form message
+Success message
+Loading state
+29. BACKUP & RECOVERY
+Create a system that allows administrators to maintain backups of:
+Database
+Uploaded media
+Website configuration
+Provide clear backup/recovery documentation.
+30. FINAL REQUIREMENT
+Build the website as a complete production-ready system, not merely a homepage.
+The final system must include:
+Frontend
+Backend
+Database
+Admin panel
+CMS
+5,000+ content scalability
+Search
+Categories
+Tags
+Documents
+Videos
+Gallery
+SEO
+Sitemap
+Analytics integration
+Advertisement/AdSense-ready placement
+Contact system
+Authentication
+Security
+Backup architecture
+Nepali/English support
+Responsive design
+Fast performance
+Before considering the project complete, test:
+All navigation links
+All forms
+Admin login
+Content creation
+Content editing
+Content deletion
+Search
+File upload
+File download
+Image display
+Video display
+Mobile layout
+Desktop layout
+SEO metadata
+Sitemap
+Robots.txt
+404 page
+Advertisement placement
+Do not leave unfinished buttons, broken links, dummy pages, lorem ipsum text, fake data or incomplete functions.
+The final website must be ready for deployment to a real domain and hosting server.
+Official Website Identity: HASTA BAHADUR DANGAR / हस्तबहादुर डाँगर .<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>हस्तबहादुर डाँगर — Hasta Bahadur Dangar</title>
+    <meta name="description" content="हस्तबहादुर डाँगरको आधिकारिक व्यक्तिगत वेबसाइट — Official website of Hasta Bahadur Dangar" />
+    <link rel="canonical" href="https://hastabahadurdangar.com/" />
+    <meta property="og:title" content="हस्तबहादुर डाँगर — Hasta Bahadur Dangar" />
+    <meta property="og:description" content="हस्तबहादुर डाँगरको आधिकारिक व्यक्तिगत वेबसाइट — Official website of Hasta Bahadur Dangar" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇳🇵</text></svg>" />
+
+    <style>
+        /* ===== RESET & BASE ===== */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        :root {
+            --primary: #1a3c6e;
+            --primary-light: #2a5a9a;
+            --primary-dark: #0f2644;
+            --accent: #c9a84c;
+            --accent-light: #e8d48a;
+            --bg: #f8f6f0;
+            --card: #ffffff;
+            --text: #1e1e2a;
+            --text-light: #4a4a5a;
+            --text-muted: #7a7a8a;
+            --border: #e4e0d8;
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --radius: 16px;
+            --radius-sm: 8px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            --font-np: 'Noto Sans Devanagari', 'Segoe UI', system-ui, sans-serif;
+            --max-width: 1200px;
+            --header-height: 72px;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: var(--font);
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding-top: var(--header-height);
+            min-height: 100vh;
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        a:hover {
+            color: var(--accent);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .np {
+            font-family: var(--font-np);
+        }
+
+        /* ===== SKELETON LOADING ===== */
+        .skeleton {
+            background: linear-gradient(90deg, #e8e4dc 25%, #f0ede6 50%, #e8e4dc 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+            border-radius: var(--radius-sm);
+        }
+        @keyframes shimmer {
+            0% {
+                background-position: 200% 0;
+            }
+            100% {
+                background-position: -200% 0;
+            }
+        }
+
+        /* ===== HEADER / NAV ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            height: var(--header-height);
+            display: flex;
+            align-items: center;
+            transition: var(--transition);
+        }
+        header.scrolled {
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        .logo span {
+            display: none;
+        }
+        @media (min-width: 600px) {
+            .logo span {
+                display: inline;
+            }
+        }
+        .logo .np {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-left: 4px;
+        }
+
+        /* Nav */
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-links {
+            display: none;
+            list-style: none;
+            gap: 4px;
+            align-items: center;
+        }
+        @media (min-width: 992px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+        .nav-links a {
+            padding: 8px 14px;
+            border-radius: var(--radius-sm);
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text);
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: var(--primary);
+            color: #fff;
+        }
+        .nav-links a.active {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        /* Language Switcher */
+        .lang-switch {
+            display: flex;
+            gap: 2px;
+            background: var(--border);
+            border-radius: var(--radius-sm);
+            padding: 2px;
+            margin-left: 8px;
+            flex-shrink: 0;
+        }
+        .lang-switch button {
+            border: none;
+            background: transparent;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--text-light);
+            font-family: var(--font);
+        }
+        .lang-switch button.active {
+            background: var(--primary);
+            color: #fff;
+        }
+        .lang-switch button:hover:not(.active) {
+            background: rgba(26, 60, 110, 0.1);
+        }
+
+        /* Hamburger */
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 6px;
+            margin-left: 8px;
+        }
+        .hamburger span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: var(--text);
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+        .hamburger.open span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger.open span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.open span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+        @media (min-width: 992px) {
+            .hamburger {
+                display: none;
+            }
+        }
+
+        /* Mobile Nav Overlay */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: var(--header-height);
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(8px);
+            padding: 30px 20px;
+            overflow-y: auto;
+            z-index: 999;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .mobile-nav.open {
+            display: flex;
+        }
+        .mobile-nav a {
+            padding: 14px 18px;
+            border-radius: var(--radius-sm);
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text);
+            border-bottom: 1px solid var(--border);
+            transition: var(--transition);
+        }
+        .mobile-nav a:hover,
+        .mobile-nav a.active {
+            background: var(--primary);
+            color: #fff;
+        }
+        .mobile-nav .lang-switch {
+            margin: 16px 0 0;
+            padding: 4px;
+            background: var(--border);
+            border-radius: var(--radius-sm);
+            align-self: flex-start;
+        }
+        .mobile-nav .lang-switch button {
+            padding: 8px 16px;
+            font-size: 0.9rem;
+        }
+
+        /* ===== PAGE SECTIONS ===== */
+        .page-section {
+            display: none;
+            padding: 40px 0 60px;
+            animation: fadeUp 0.4s ease;
+        }
+        .page-section.active {
+            display: block;
+        }
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .page-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+        .page-title .np {
+            font-size: 1.8rem;
+            display: block;
+            opacity: 0.7;
+            font-weight: 400;
+        }
+        .page-subtitle {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-bottom: 32px;
+            border-left: 4px solid var(--accent);
+            padding-left: 16px;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: #fff;
+            border-radius: var(--radius);
+            padding: 60px 40px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.15), transparent 70%);
+            border-radius: 50%;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .hero h1 .np {
+            font-size: 2rem;
+            display: block;
+            font-weight: 400;
+            opacity: 0.85;
+            margin-top: 2px;
+        }
+        .hero p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            margin: 16px 0 28px;
+            max-width: 540px;
+        }
+        .hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font);
+            text-decoration: none;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: var(--primary-dark);
+        }
+        .btn-primary:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(201, 168, 76, 0.35);
+        }
+        .btn-outline {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+        }
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: #fff;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: var(--primary-light);
+            color: #fff;
+        }
+        .btn-secondary:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(26, 60, 110, 0.3);
+        }
+        .btn-danger {
+            background: #c0392b;
+            color: #fff;
+        }
+        .btn-danger:hover {
+            background: #a93226;
+        }
+        .btn-sm {
+            padding: 6px 16px;
+            font-size: 0.8rem;
+        }
+
+        /* ===== CARDS ===== */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+            margin: 24px 0;
+        }
+        .card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 24px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid var(--border);
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.1);
+        }
+        .card-img {
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            margin: -24px -24px 16px;
+            height: 180px;
+            background: var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-size: 2rem;
+        }
+        .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+        .card h3 a {
+            color: var(--text);
+        }
+        .card h3 a:hover {
+            color: var(--primary);
+        }
+        .card .meta {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+        .card .excerpt {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        .card .tag {
+            display: inline-block;
+            background: var(--bg);
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin: 8px 4px 0 0;
+        }
+
+        /* ===== GRID LAYOUTS ===== */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        @media (min-width: 768px) {
+            .two-col {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+        .three-col {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+        @media (min-width: 768px) {
+            .three-col {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* ===== FORMS ===== */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+            color: var(--text);
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 1rem;
+            font-family: var(--font);
+            transition: var(--transition);
+            background: #fff;
+            color: var(--text);
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(26, 60, 110, 0.1);
+        }
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .form-group .help {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+        @media (min-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* ===== ADMIN DASHBOARD ===== */
+        .admin-panel {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 24px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+        .stat-card {
+            background: var(--bg);
+            padding: 16px 20px;
+            border-radius: var(--radius-sm);
+            text-align: center;
+        }
+        .stat-card .num {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .stat-card .label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+        .admin-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 12px;
+        }
+        .admin-tabs button {
+            padding: 8px 18px;
+            border: none;
+            background: transparent;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--text-light);
+            font-family: var(--font);
+        }
+        .admin-tabs button.active {
+            background: var(--primary);
+            color: #fff;
+        }
+        .admin-tabs button:hover:not(.active) {
+            background: var(--border);
+        }
+        .admin-content {
+            min-height: 300px;
+        }
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .admin-table th,
+        .admin-table td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        .admin-table th {
+            background: var(--bg);
+            font-weight: 600;
+            color: var(--text-light);
+        }
+        .admin-table tr:hover td {
+            background: rgba(26, 60, 110, 0.03);
+        }
+        .admin-table .actions {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .admin-table .actions button {
+            padding: 2px 12px;
+            border: none;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font);
+        }
+        .admin-table .actions .edit {
+            background: var(--primary-light);
+            color: #fff;
+        }
+        .admin-table .actions .edit:hover {
+            background: var(--primary);
+        }
+        .admin-table .actions .delete {
+            background: #c0392b;
+            color: #fff;
+        }
+        .admin-table .actions .delete:hover {
+            background: #a93226;
+        }
+        .admin-table .actions .view {
+            background: var(--accent);
+            color: var(--primary-dark);
+        }
+        .admin-table .actions .view:hover {
+            background: var(--accent-light);
+        }
+
+        /* ===== SEARCH ===== */
+        .search-box {
+            display: flex;
+            gap: 12px;
+            max-width: 600px;
+            margin: 0 0 24px;
+        }
+        .search-box input {
+            flex: 1;
+            padding: 12px 18px;
+            border: 2px solid var(--border);
+            border-radius: 50px;
+            font-size: 1rem;
+            transition: var(--transition);
+            font-family: var(--font);
+        }
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(26, 60, 110, 0.08);
+        }
+        .search-box button {
+            padding: 12px 28px;
+            border: none;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font);
+            white-space: nowrap;
+        }
+        .search-box button:hover {
+            background: var(--primary-dark);
+        }
+        .search-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .search-filters button {
+            padding: 4px 16px;
+            border: 2px solid var(--border);
+            border-radius: 20px;
+            background: transparent;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font);
+            color: var(--text-light);
+        }
+        .search-filters button.active {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+        .search-filters button:hover:not(.active) {
+            border-color: var(--primary);
+        }
+        .search-result {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .search-result h4 {
+            font-size: 1.05rem;
+        }
+        .search-result .snippet {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        .search-result .type {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===== GALLERY ===== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        .gallery-item {
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            background: var(--border);
+            aspect-ratio: 4/3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow);
+        }
+        .gallery-item .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            padding: 8px 12px;
+            font-size: 0.8rem;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        .gallery-item:hover .caption {
+            opacity: 1;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--primary-dark);
+            color: rgba(255, 255, 255, 0.85);
+            padding: 48px 0 24px;
+            margin-top: 40px;
+        }
+        footer .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        @media (min-width: 768px) {
+            footer .container {
+                grid-template-columns: 2fr 1fr 1fr 1fr;
+            }
+        }
+        footer h4 {
+            color: #fff;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+        footer a {
+            color: rgba(255, 255, 255, 0.7);
+            display: block;
+            padding: 4px 0;
+            font-size: 0.9rem;
+        }
+        footer a:hover {
+            color: var(--accent-light);
+        }
+        footer .copyright {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 16px;
+        }
+        .social-links {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 12px 0;
+        }
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            color: #fff;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        .social-links a:hover {
+            background: var(--accent);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        /* ===== TOAST / ALERT ===== */
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            padding: 16px 24px;
+            border-radius: var(--radius-sm);
+            background: var(--primary);
+            color: #fff;
+            font-weight: 500;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            z-index: 9999;
+            transform: translateY(120px);
+            opacity: 0;
+            transition: var(--transition);
+            max-width: 400px;
+        }
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        .toast.error {
+            background: #c0392b;
+        }
+        .toast.success {
+            background: #27ae60;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .hero {
+                padding: 32px 20px;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero h1 .np {
+                font-size: 1.3rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .page-title {
+                font-size: 1.6rem;
+            }
+            .page-title .np {
+                font-size: 1.2rem;
+            }
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+            .admin-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+            .admin-table {
+                font-size: 0.75rem;
+            }
+            .admin-table th,
+            .admin-table td {
+                padding: 6px 8px;
+            }
+            .admin-table .actions {
+                flex-direction: column;
+                gap: 4px;
+            }
+            .search-box {
+                flex-direction: column;
+            }
+            .search-box button {
+                width: 100%;
+                justify-content: center;
+            }
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+            .three-col {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== MISC ===== */
+        .text-center {
+            text-align: center;
+        }
+        .mt-16 {
+            margin-top: 16px;
+        }
+        .mt-24 {
+            margin-top: 24px;
+        }
+        .mt-32 {
+            margin-top: 32px;
+        }
+        .mb-16 {
+            margin-bottom: 16px;
+        }
+        .mb-24 {
+            margin-bottom: 24px;
+        }
+        .gap-8 {
+            gap: 8px;
+        }
+        .flex {
+            display: flex;
+        }
+        .flex-wrap {
+            flex-wrap: wrap;
+        }
+        .items-center {
+            align-items: center;
+        }
+        .justify-between {
+            justify-content: space-between;
+        }
+        .hidden {
+            display: none !important;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            background: var(--accent);
+            color: var(--primary-dark);
+        }
+        .badge-primary {
+            background: var(--primary);
+            color: #fff;
+        }
+        .badge-success {
+            background: #27ae60;
+            color: #fff;
+        }
+        .badge-danger {
+            background: #c0392b;
+            color: #fff;
+        }
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-muted);
+        }
+        .empty-state .icon {
+            font-size: 4rem;
+            margin-bottom: 16px;
+        }
+        .empty-state h3 {
+            font-size: 1.3rem;
+            color: var(--text);
+        }
+        .breadcrumb {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--primary);
+        }
+        .breadcrumb span {
+            margin: 0 6px;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+        .lightbox.open {
+            display: flex;
+        }
+        .lightbox img {
+            max-width: 90%;
+            max-height: 80vh;
+            border-radius: var(--radius-sm);
+            object-fit: contain;
+        }
+        .lightbox .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 3rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-family: var(--font);
+        }
+
+        /* ===== PRINT ===== */
+        @media print {
+            header,
+            footer,
+            .hamburger,
+            .mobile-nav {
+                display: none !important;
+            }
+            body {
+                padding-top: 0;
+                background: #fff;
+            }
+            .page-section {
+                display: block !important;
+                padding: 20px 0;
+            }
+            .hero {
+                background: var(--primary) !important;
+                color: #fff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header id="mainHeader">
+        <div class="header-inner">
+            <a href="#" class="logo" data-nav="home">
+                <div class="logo-icon">ह</div>
+                <span>हस्तबहादुर डाँगर</span>
+                <span class="np">Hasta Bahadur Dangar</span>
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#" data-nav="home" class="active">गृह</a></li>
+                    <li><a href="#" data-nav="about">परिचय</a></li>
+                    <li><a href="#" data-nav="articles">लेख</a></li>
+                    <li><a href="#" data-nav="documents">कागजात</a></li>
+                    <li><a href="#" data-nav="videos">भिडियो</a></li>
+                    <li><a href="#" data-nav="gallery">ग्यालरी</a></li>
+                    <li><a href="#" data-nav="contact">सम्पर्क</a></li>
+                    <li><a href="#" data-nav="admin" style="background:var(--accent);color:var(--primary-dark);">Admin</a></li>
+                </ul>
+                <div class="lang-switch" id="langSwitch">
+                    <button class="active" data-lang="ne">नेपाली</button>
+                    <button data-lang="en">English</button>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE NAV ===== -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#" data-nav="home" class="active">गृह</a>
+        <a href="#" data-nav="about">परिचय</a>
+        <a href="#" data-nav="articles">लेख</a>
+        <a href="#" data-nav="documents">कागजात</a>
+        <a href="#" data-nav="videos">भिडियो</a>
+        <a href="#" data-nav="gallery">ग्यालरी</a>
+        <a href="#" data-nav="contact">सम्पर्क</a>
+        <a href="#" data-nav="admin" style="background:var(--accent);color:var(--primary-dark);border-radius:8px;text-align:center;">Admin</a>
+        <div class="lang-switch">
+            <button class="active" data-lang="ne">नेपाली</button>
+            <button data-lang="en">English</button>
+        </div>
+    </div>
+
+    <!-- ===== TOAST ===== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox">
+        <button class="close" id="lightboxClose">&times;</button>
+        <img id="lightboxImg" src="" alt="" />
+    </div>
+
+    <!-- ================================================================ -->
+    <!-- ===== PAGE: HOME ===== -->
+    <section class="page-section active" id="page-home">
+        <div class="container">
+            <!-- Hero -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>
+                        हस्तबहादुर डाँगर
+                        <span class="np">Hasta Bahadur Dangar</span>
+                    </h1>
+                    <p data-i18n="hero-desc">समाजसेवी, लेखक, शिक्षाविद् र अनुसन्धानकर्ता — Social worker, writer, educator &amp; researcher.</p>
+                    <div class="hero-btns">
+                        <a href="#" data-nav="about" class="btn btn-primary">मेरो परिचय</a>
+                        <a href="#" data-nav="documents" class="btn btn-outline">मेरा कार्यहरू</a>
+                        <a href="#" data-nav="articles" class="btn btn-outline">लेखहरू हेर्नुहोस्</a>
+                        <a href="#" data-nav="contact" class="btn btn-outline">सम्पर्क गर्नुहोस्</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="admin-stats" style="margin-bottom:32px;">
+                <div class="stat-card"><div class="num" id="statArticles">0</div><div class="label">लेख</div></div>
+                <div class="stat-card"><div class="num" id="statDocuments">0</div><div class="label">कागजात</div></div>
+                <div class="stat-card"><div class="num" id="statVideos">0</div><div class="label">भिडियो</div></div>
+                <div class="stat-card"><div class="num" id="statProjects">0</div><div class="label">परियोजना</div></div>
+            </div>
+
+            <!-- Featured Content -->
+            <div class="two-col">
+                <div>
+                    <h2 class="page-title" style="font-size:1.4rem;">🔥 विशेष लेख</h2>
+                    <div id="featuredArticles" class="card-grid" style="grid-template-columns:1fr;"></div>
+                </div>
+                <div>
+                    <h2 class="page-title" style="font-size:1.4rem;">📄 हालका कागजात</h2>
+                    <div id="recentDocuments" class="card-grid" style="grid-template-columns:1fr;"></div>
+                </div>
+            </div>
+
+            <!-- Videos & Gallery -->
+            <div class="three-col mt-24">
+                <div>
+                    <h3>🎬 भिडियो</h3>
+                    <div id="recentVideos" class="card-grid" style="grid-template-columns:1fr;"></div>
+                </div>
+                <div>
+                    <h3>🖼️ ग्यालरी</h3>
+                    <div id="recentGallery" class="gallery-grid" style="grid-template-columns:repeat(3,1fr);"></div>
+                </div>
+                <div>
+                    <h3>🔗 महत्वपूर्ण लिङ्क</h3>
+                    <div class="card" style="padding:16px;">
+                        <a href="#" data-nav="about">👉 परिचय</a><br />
+                        <a href="#" data-nav="articles">👉 सबै लेख</a><br />
+                        <a href="#" data-nav="documents">👉 सबै कागजात</a><br />
+                        <a href="#" data-nav="videos">👉 सबै भिडियो</a><br />
+                        <a href="#" data-nav="gallery">👉 पूरा ग्यालरी</a><br />
+                        <a href="#" data-nav="contact">👉 सम्पर्क</a>
+                    </div>
+                    <div class="social-links mt-16" id="homeSocial">
+                        <a href="#" title="YouTube">▶</a>
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="TikTok">♪</a>
+                        <a href="#" title="Instagram">◉</a>
+                        <a href="#" title="X">✕</a>
+                        <a href="#" title="LinkedIn">in</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: ABOUT ===== -->
+    <section class="page-section" id="page-about">
+        <div class="container">
+            <h1 class="page-title">परिचय <span class="np">About</span></h1>
+            <div class="page-subtitle">हस्तबहादुर डाँगर — जीवनी, शिक्षा, अनुभव र उपलब्धिहरू</div>
+
+            <div class="two-col">
+                <div>
+                    <div class="card">
+                        <h3>📖 जीवनी / Biography</h3>
+                        <p contenteditable="true" data-placeholder="यहाँ जीवनी लेख्नुहोस्...">हस्तबहादुर डाँगर एक समाजसेवी, लेखक, शिक्षाविद् र अनुसन्धानकर्ता हुनुहुन्छ। उहाँको जन्म नेपालको पश्चिमाञ्चल क्षेत्रमा भएको थियो। उहाँले शिक्षा, सामाजिक न्याय र सांस्कृतिक संरक्षणमा उल्लेखनीय योगदान पुर्याउनुभएको छ।</p>
+                        <p contenteditable="true" data-placeholder="अधिक जानकारी...">हस्तबहादुर डाँगर is a social worker, writer, educator, and researcher. He was born in the western region of Nepal. He has made significant contributions to education, social justice, and cultural preservation.</p>
+                    </div>
+                    <div class="card mt-16">
+                        <h3>🎓 शिक्षा / Education</h3>
+                        <ul contenteditable="true" data-placeholder="शिक्षा विवरण...">
+                            <li>📚 स्नातकोत्तर — त्रिभुवन विश्वविद्यालय</li>
+                            <li>📚 स्नातक — त्रिभुवन विश्वविद्यालय</li>
+                            <li>📚 प्रमाणपत्र — शिक्षा तथा मानव संसाधन</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="card">
+                        <h3>💼 अनुभव / Experience</h3>
+                        <ul contenteditable="true" data-placeholder="अनुभव विवरण...">
+                            <li>🔹 शिक्षक — २० वर्ष</li>
+                            <li>🔹 समाजसेवी — १५ वर्ष</li>
+                            <li>🔹 लेखक — १० वर्ष</li>
+                        </ul>
+                    </div>
+                    <div class="card mt-16">
+                        <h3>🏆 उपलब्धिहरू / Achievements</h3>
+                        <ul contenteditable="true" data-placeholder="उपलब्धिहरू...">
+                            <li>⭐ राष्ट्रिय सम्मान — २०७५</li>
+                            <li>⭐ शिक्षा पुरस्कार — २०७८</li>
+                            <li>⭐ साहित्य सम्मान — २०८०</li>
+                        </ul>
+                    </div>
+                    <div class="card mt-16">
+                        <h3>🔗 सामाजिक सञ्जाल</h3>
+                        <div class="social-links">
+                            <a href="#">▶</a><a href="#">f</a><a href="#">♪</a>
+                            <a href="#">◉</a><a href="#">✕</a><a href="#">in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: ARTICLES ===== -->
+    <section class="page-section" id="page-articles">
+        <div class="container">
+            <div class="flex items-center justify-between flex-wrap gap-8">
+                <h1 class="page-title" style="margin-bottom:0;">📰 लेखहरू <span class="np">Articles</span></h1>
+                <div class="flex items-center gap-8">
+                    <input type="text" id="articleSearchInput" placeholder="लेख खोज्नुहोस्..." style="padding:8px 16px;border:2px solid var(--border);border-radius:50px;font-size:0.9rem;font-family:var(--font);min-width:180px;" />
+                    <button onclick="filterArticles()" class="btn btn-primary btn-sm">खोज</button>
+                </div>
+            </div>
+            <div class="breadcrumb"><a href="#" data-nav="home">गृह</a> <span>›</span> लेखहरू</div>
+            <div id="articlesList" class="card-grid"></div>
+            <div id="articlesPagination" class="flex items-center justify-between flex-wrap gap-8 mt-24"></div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: DOCUMENTS ===== -->
+    <section class="page-section" id="page-documents">
+        <div class="container">
+            <h1 class="page-title">📄 कागजातहरू <span class="np">Documents</span></h1>
+            <div class="breadcrumb"><a href="#" data-nav="home">गृह</a> <span>›</span> कागजातहरू</div>
+            <div id="documentsList" class="card-grid"></div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: VIDEOS ===== -->
+    <section class="page-section" id="page-videos">
+        <div class="container">
+            <h1 class="page-title">🎬 भिडियोहरू <span class="np">Videos</span></h1>
+            <div class="breadcrumb"><a href="#" data-nav="home">गृह</a> <span>›</span> भिडियोहरू</div>
+            <div id="videosList" class="card-grid"></div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: GALLERY ===== -->
+    <section class="page-section" id="page-gallery">
+        <div class="container">
+            <h1 class="page-title">🖼️ ग्यालरी <span class="np">Gallery</span></h1>
+            <div class="breadcrumb"><a href="#" data-nav="home">गृह</a> <span>›</span> ग्यालरी</div>
+            <div id="galleryList" class="gallery-grid"></div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: CONTACT ===== -->
+    <section class="page-section" id="page-contact">
+        <div class="container">
+            <h1 class="page-title">📬 सम्पर्क <span class="np">Contact</span></h1>
+            <div class="breadcrumb"><a href="#" data-nav="home">गृह</a> <span>›</span> सम्पर्क</div>
+            <div class="two-col">
+                <div>
+                    <div class="card">
+                        <h3>📝 सन्देश पठाउनुहोस्</h3>
+                        <form id="contactForm">
+                            <div class="form-group"><label>पूरा नाम / Full Name</label><input type="text" id="contactName" required placeholder="तपाईंको नाम..." /></div>
+                            <div class="form-group"><label>इमेल / Email</label><input type="email" id="contactEmail" required placeholder="तपाईंको इमेल..." /></div>
+                            <div class="form-group"><label>फोन / Phone</label><input type="tel" id="contactPhone" placeholder="फोन नम्बर..." /></div>
+                            <div class="form-group"><label>विषय / Subject</label><input type="text" id="contactSubject" required placeholder="विषय..." /></div>
+                            <div class="form-group"><label>सन्देश / Message</label><textarea id="contactMessage" required placeholder="तपाईंको सन्देश..."></textarea></div>
+                            <button type="submit" class="btn btn-primary">पठाउनुहोस्</button>
+                        </form>
+                    </div>
+                </div>
+                <div>
+                    <div class="card">
+                        <h3>📞 सम्पर्क विवरण</h3>
+                        <p contenteditable="true" data-placeholder="सम्पर्क विवरण..."><strong>ठेगाना:</strong> काठमाडौं, नेपाल<br />
+                        <strong>फोन:</strong> +977-98XXXXXXXX<br />
+                        <strong>इमेल:</strong> info@hastabahadurdangar.com</p>
+                    </div>
+                    <div class="card mt-16">
+                        <h3>🔗 सामाजिक सञ्जाल</h3>
+                        <div class="social-links">
+                            <a href="#">▶</a><a href="#">f</a><a href="#">♪</a>
+                            <a href="#">◉</a><a href="#">✕</a><a href="#">in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PAGE: ADMIN ===== -->
+    <section class="page-section" id="page-admin">
+        <div class="container">
+            <h1 class="page-title">🔐 व्यवस्थापन <span class="np">Admin Dashboard</span></h1>
+            <div class="breadcrumb"><a href="#" data-nav="home">गृह</a> <span>›</span> व्यवस्थापन</div>
+
+            <!-- Login -->
+            <div id="adminLogin" class="admin-panel" style="max-width:400px;margin:0 auto;">
+                <h3>Admin Login</h3>
+                <form id="adminLoginForm">
+                    <div class="form-group"><label>Username</label><input type="text" id="adminUser" value="admin" /></div>
+                    <div class="form-group"><label>Password</label><input type="password" id="adminPass" value="admin123" /></div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <p style="font-size:0.8rem;color:var(--text-muted);margin-top:8px;">Default: admin / admin123</p>
+                </form>
+            </div>
+
+            <!-- Dashboard -->
+            <div id="adminDashboard" class="hidden">
+                <div class="admin-panel">
+                    <div class="flex items-center justify-between flex-wrap gap-8">
+                        <div class="flex items-center gap-8">
+                            <span class="badge badge-success">✅ Logged in</span>
+                            <button onclick="adminLogout()" class="btn btn-danger btn-sm">Logout</button>
+                        </div>
+                        <div class="flex items-center gap-8">
+                            <button onclick="changeAdminPassword()" class="btn btn-secondary btn-sm">Change Password</button>
+                        </div>
+                    </div>
+                    <div class="admin-stats mt-16">
+                        <div class="stat-card"><div class="num" id="adminStatArticles">0</div><div class="label">लेख</div></div>
+                        <div class="stat-card"><div class="num" id="adminStatDocuments">0</div><div class="label">कागजात</div></div>
+                        <div class="stat-card"><div class="num" id="adminStatVideos">0</div><div class="label">भिडियो</div></div>
+                        <div class="stat-card"><div class="num" id="adminStatProjects">0</div><div class="label">परियोजना</div></div>
+                        <div class="stat-card"><div class="num" id="adminStatMessages">0</div><div class="label">सन्देश</div></div>
+                    </div>
+
+                    <div class="admin-tabs" id="adminTabs">
+                        <button class="active" data-tab="content">📄 Content</button>
+                        <button data-tab="add">➕ Add New</button>
+                        <button data-tab="categories">📂 Categories</button>
+                        <button data-tab="messages">💬 Messages</button>
+                        <button data-tab="seo">🔍 SEO</button>
+                        <button data-tab="settings">⚙️ Settings</button>
+                    </div>
+
+                    <div class="admin-content">
+                        <!-- Tab: Content -->
+                        <div id="adminTabContent" class="admin-tab-content">
+                            <div class="flex items-center justify-between flex-wrap gap-8 mb-16">
+                                <div>
+                                    <select id="adminContentType" onchange="renderAdminContent()" style="padding:6px 12px;border:2px solid var(--border);border-radius:var(--radius-sm);font-family:var(--font);">
+                                        <option value="articles">लेखहरू</option>
+                                        <option value="documents">कागजातहरू</option>
+                                        <option value="videos">भिडियोहरू</option>
+                                        <option value="projects">परियोजनाहरू</option>
+                                    </select>
+                                </div>
+                                <span id="adminContentCount" style="color:var(--text-muted);font-size:0.9rem;">0 entries</span>
+                            </div>
+                            <div id="adminContentTable"></div>
+                        </div>
+
+                        <!-- Tab: Add New -->
+                        <div id="adminTabAdd" class="admin-tab-content hidden">
+                            <h3>➕ नयाँ थप्नुहोस्</h3>
+                            <form id="adminAddForm">
+                                <div class="form-row">
+                                    <div class="form-group"><label>शीर्षक / Title *</label><input type="text" id="addTitle" required placeholder="शीर्षक..." /></div>
+                                    <div class="form-group"><label>प्रकार / Type *</label>
+                                        <select id="addType">
+                                            <option value="article">लेख</option>
+                                            <option value="document">कागजात</option>
+                                            <option value="video">भिडियो</option>
+                                            <option value="project">परियोजना</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group"><label>वर्णन / Description</label><textarea id="addDesc" rows="2" placeholder="संक्षिप्त वर्णन..."></textarea></div>
+                                <div class="form-group"><label>सामग्री / Content</label><textarea id="addContent" rows="4" placeholder="पूरा सामग्री..."></textarea></div>
+                                <div class="form-row">
+                                    <div class="form-group"><label>श्रेणी / Category</label><input type="text" id="addCategory" placeholder="श्रेणी..." /></div>
+                                    <div class="form-group"><label>ट्याग / Tags</label><input type="text" id="addTags" placeholder="ट्याग, अल्पविरामले..." /></div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group"><label>Featured Image URL</label><input type="text" id="addImage" placeholder="https://example.com/image.jpg" /></div>
+                                    <div class="form-group"><label>SEO Title</label><input type="text" id="addSeoTitle" placeholder="SEO शीर्षक..." /></div>
+                                </div>
+                                <div class="form-group"><label>SEO Description</label><input type="text" id="addSeoDesc" placeholder="SEO वर्णन..." /></div>
+                                <button type="submit" class="btn btn-primary">➕ थप्नुहोस्</button>
+                            </form>
+                        </div>
+
+                        <!-- Tab: Categories -->
+                        <div id="adminTabCategories" class="admin-tab-content hidden">
+                            <h3>📂 श्रेणीहरू</h3>
+                            <div class="flex items-center gap-8 mb-16">
+                                <input type="text" id="newCategoryInput" placeholder="नयाँ श्रेणी..." style="padding:8px 16px;border:2px solid var(--border);border-radius:var(--radius-sm);font-family:var(--font);flex:1;" />
+                                <button onclick="addCategory()" class="btn btn-primary btn-sm">➕ थप्नुहोस्</button>
+                            </div>
+                            <div id="categoriesList" class="flex flex-wrap gap-8"></div>
+                        </div>
+
+                        <!-- Tab: Messages -->
+                        <div id="adminTabMessages" class="admin-tab-content hidden">
+                            <h3>💬 सन्देशहरू</h3>
+                            <div id="adminMessagesList"></div>
+                        </div>
+
+                        <!-- Tab: SEO -->
+                        <div id="adminTabSeo" class="admin-tab-content hidden">
+                            <h3>🔍 SEO Settings</h3>
+                            <form id="seoSettingsForm">
+                                <div class="form-group"><label>Site Title</label><input type="text" id="seoSiteTitle" value="हस्तबहादुर डाँगर — Hasta Bahadur Dangar" /></div>
+                                <div class="form-group"><label>Meta Description</label><textarea id="seoMetaDesc" rows="2">हस्तबहादुर डाँगरको आधिकारिक व्यक्तिगत वेबसाइट — Official website of Hasta Bahadur Dangar</textarea></div>
+                                <div class="form-group"><label>Keywords</label><input type="text" id="seoKeywords" value="हस्तबहादुर डाँगर, Hasta Bahadur Dangar, समाजसेवी, लेखक" /></div>
+                                <button type="submit" class="btn btn-primary">💾 Save SEO</button>
+                            </form>
+                            <div class="mt-16">
+                                <h4>XML Sitemap</h4>
+                                <button onclick="generateSitemap()" class="btn btn-secondary btn-sm">📄 Generate Sitemap</button>
+                                <pre id="sitemapOutput" style="background:var(--bg);padding:16px;border-radius:var(--radius-sm);margin-top:8px;font-size:0.8rem;max-height:200px;overflow:auto;white-space:pre-wrap;"></pre>
+                            </div>
+                        </div>
+
+                        <!-- Tab: Settings -->
+                        <div id="adminTabSettings" class="admin-tab-content hidden">
+                            <h3>⚙️ Site Settings</h3>
+                            <form id="siteSettingsForm">
+                                <div class="form-group"><label>Site Name</label><input type="text" id="siteName" value="हस्तबहादुर डाँगर" /></div>
+                                <div class="form-group"><label>English Name</label><input type="text" id="siteNameEn" value="Hasta Bahadur Dangar" /></div>
+                                <div class="form-group"><label>Footer Text</label><input type="text" id="siteFooter" value="© 2026 Hasta Bahadur Dangar. All Rights Reserved." /></div>
+                                <button type="submit" class="btn btn-primary">💾 Save Settings</button>
+                            </form>
+                            <div class="mt-16">
+                                <h4>🔄 Backup</h4>
+                                <button onclick="exportBackup()" class="btn btn-secondary btn-sm">📥 Export Backup</button>
+                                <button onclick="document.getElementById('backupFileInput').click()" class="btn btn-secondary btn-sm">📤 Import Backup</button>
+                                <input type="file" id="backupFileInput" accept=".json" style="display:none;" onchange="importBackup(event)" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>हस्तबहादुर डाँगर</h4>
+                <p style="font-size:0.9rem;opacity:0.7;">समाजसेवी, लेखक, शिक्षाविद् र अनुसन्धानकर्ता</p>
+                <div class="social-links" style="margin-top:12px;">
+                    <a href="#">▶</a><a href="#">f</a><a href="#">♪</a>
+                    <a href="#">◉</a><a href="#">✕</a><a href="#">in</a>
+                </div>
+            </div>
+            <div>
+                <h4>लिङ्कहरू</h4>
+                <a href="#" data-nav="about">परिचय</a>
+                <a href="#" data-nav="articles">लेख</a>
+                <a href="#" data-nav="documents">कागजात</a>
+                <a href="#" data-nav="videos">भिडियो</a>
+                <a href="#" data-nav="gallery">ग्यालरी</a>
+                <a href="#" data-nav="contact">सम्पर्क</a>
+            </div>
+            <div>
+                <h4>कानुनी</h4>
+                <a href="#" onclick="showLegal('privacy')">गोपनीयता नीति</a>
+                <a href="#" onclick="showLegal('terms')">नियम र सर्तहरू</a>
+                <a href="#" onclick="showLegal('disclaimer')">अस्वीकरण</a>
+                <a href="#" onclick="showLegal('cookies')">कुकी नीति</a>
+            </div>
+            <div>
+                <h4>अन्य</h4>
+                <a href="#" onclick="showLegal('sitemap')">साइट नक्सा</a>
+                <a href="#" data-nav="admin">Admin</a>
+            </div>
+            <div class="copyright" id="footerCopyright">© 2026 Hasta Bahadur Dangar. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <!-- ================================================================ -->
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // ============================================================
+        // DATA LAYER (localStorage as DB)
+        // ============================================================
+        const DB = {
+            get(key, def) { try { const d = localStorage.getItem('hbd_' + key); return d ? JSON.parse(d) : def; } catch (
+                e) { return def; } },
+            set(key, val) { localStorage.setItem('hbd_' + key, JSON.stringify(val)); },
+            remove(key) { localStorage.removeItem('hbd_' + key); }
+        };
+
+        // Default data
+        function getDefaultData() {
+            const now = Date.now();
+            return {
+                articles: [{
+                    id: 'a1',
+                    title: 'समाजसेवामा युवाको भूमिका',
+                    slug: 'samajsevama-yuvako-bhumika',
+                    desc: 'युवा शक्तिले समाज परिवर्तनमा पुर्याउने योगदान',
+                    content: 'युवा शक्ति समाज परिवर्तनको मूल आधार हो...',
+                    category: 'समाज',
+                    tags: ['युवा', 'समाजसेवा'],
+                    image: '',
+                    type: 'article',
+                    author: 'हस्तबहादुर डाँगर',
+                    date: now - 86400000 * 2,
+                    updated: now - 86400000 * 2,
+                    seoTitle: 'समाजसेवामा युवाको भूमिका - हस्तबहादुर डाँगर',
+                    seoDesc: 'युवा शक्तिले समाज परिवर्तनमा पुर्याउने योगदान बारे लेख'
+                }, {
+                    id: 'a2',
+                    title: 'शिक्षाको महत्त्व',
+                    slug: 'sikshako-mahatva',
+                    desc: 'शिक्षाले जीवनमा पार्ने प्रभाव',
+                    content: 'शिक्षा मानव जीवनको आधार हो...',
+                    category: 'शिक्षा',
+                    tags: ['शिक्षा', 'जीवन'],
+                    image: '',
+                    type: 'article',
+                    author: 'हस्तबहादुर डाँगर',
+                    date: now - 86400000 * 5,
+                    updated: now - 86400000 * 5,
+                    seoTitle: 'शिक्षाको महत्त्व - हस्तबहादुर डाँगर',
+                    seoDesc: 'शिक्षाले जीवनमा पार्ने प्रभाव बारे लेख'
+                }, {
+                    id: 'a3',
+                    title: 'नेपाली संस्कृति संरक्षण',
+                    slug: 'nepali-sanskriti-sanrakshan',
+                    desc: 'नेपाली संस्कृतिको संरक्षण र प्रवर्द्धन',
+                    content: 'नेपाली संस्कृति विश्वकै सम्पदा हो...',
+                    category: 'संस्कृति',
+                    tags: ['संस्कृति', 'नेपाल'],
+                    image: '',
+                    type: 'article',
+                    author: 'हस्तबहादुर डाँगर',
+                    date: now - 86400000 * 10,
+                    updated: now - 86400000 * 10,
+                    seoTitle: 'नेपाली संस्कृति संरक्षण - हस्तबहादुर डाँगर',
+                    seoDesc: 'नेपाली संस्कृतिको संरक्षण र प्रवर्द्धन बारे'
+                }],
+                documents: [{
+                    id: 'd1',
+                    title: 'वार्षिक प्रतिवेदन २०७९',
+                    slug: 'barsik-prativedan-2079',
+                    desc: 'आर्थिक वर्ष २०७९/८० को प्रतिवेदन',
+                    content: 'प्रतिवेदनको पूरा विवरण...',
+                    category: 'प्रतिवेदन',
+                    tags: ['प्रतिवेदन', 'वार्षिक'],
+                    image: '',
+                    type: 'document',
+                    file: 'report2079.pdf',
+                    fileType: 'pdf',
+                    fileSize: '2.4 MB',
+                    date: now - 86400000 * 15,
+                    seoTitle: 'वार्षिक प्रतिवेदन २०७९',
+                    seoDesc: 'आर्थिक वर्ष २०७९/८० को प्रतिवेदन'
+                }, {
+                    id: 'd2',
+                    title: 'शिक्षा नीति २०८०',
+                    slug: 'siksha-niti-2080',
+                    desc: 'राष्ट्रिय शिक्षा नीति २०८० को सारांश',
+                    content: 'शिक्षा नीतिको मुख्य बुँदाहरू...',
+                    category: 'शिक्षा',
+                    tags: ['शिक्षा', 'नीति'],
+                    image: '',
+                    type: 'document',
+                    file: 'siksha_niti_2080.pdf',
+                    fileType: 'pdf',
+                    fileSize: '1.8 MB',
+                    date: now - 86400000 * 8,
+                    seoTitle: 'शिक्षा नीति २०८०',
+                    seoDesc: 'राष्ट्रिय शिक्षा नीति २०८० को सारांश'
+                }],
+                videos: [{
+                    id: 'v1',
+                    title: 'समाजसेवा यात्रा',
+                    slug: 'samajseva-yatra',
+                    desc: 'हस्तबहादुर डाँगरको समाजसेवा यात्रा',
+                    content: 'भिडियो विवरण...',
+                    category: 'समाजसेवा',
+                    tags: ['समाजसेवा', 'यात्रा'],
+                    image: '',
+                    type: 'video',
+                    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                    date: now - 86400000 * 3,
+                    seoTitle: 'समाजसेवा यात्रा - हस्तबहादुर डाँगर',
+                    seoDesc: 'हस्तबहादुर डाँगरको समाजसेवा यात्रा'
+                }, {
+                    id: 'v2',
+                    title: 'शिक्षा क्षेत्रमा योगदान',
+                    slug: 'siksha-kshetrama-yogdan',
+                    desc: 'शिक्षा क्षेत्रमा गरेको योगदान',
+                    content: 'भिडियो विवरण...',
+                    category: 'शिक्षा',
+                    tags: ['शिक्षा', 'योगदान'],
+                    image: '',
+                    type: 'video',
+                    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                    date: now - 86400000 * 7,
+                    seoTitle: 'शिक्षा क्षेत्रमा योगदान - हस्तबहादुर डाँगर',
+                    seoDesc: 'शिक्षा क्षेत्रमा गरेको योगदान'
+                }],
+                projects: [{
+                    id: 'p1',
+                    title: 'गाउँमा पुस्तकालय',
+                    slug: 'gauma-pustakalaya',
+                    desc: 'ग्रामीण क्षेत्रमा पुस्तकालय स्थापना',
+                    content: 'परियोजना विवरण...',
+                    category: 'शिक्षा',
+                    tags: ['पुस्तकालय', 'गाउँ'],
+                    image: '',
+                    type: 'project',
+                    date: now - 86400000 * 20,
+                    seoTitle: 'गाउँमा पुस्तकालय - हस्तबहादुर डाँगर',
+                    seoDesc: 'ग्रामीण क्षेत्रमा पुस्तकालय स्थापना'
+                }],
+                categories: ['समाज', 'शिक्षा', 'संस्कृति', 'प्रतिवेदन', 'समाजसेवा', 'नीति'],
+                messages: [],
+                settings: {
+                    siteName: 'हस्तबहादुर डाँगर',
+                    siteNameEn: 'Hasta Bahadur Dangar',
+                    footer: '© 2026 Hasta Bahadur Dangar. All Rights Reserved.',
+                    seoTitle: 'हस्तबहादुर डाँगर — Hasta Bahadur Dangar',
+                    seoDesc: 'हस्तबहादुर डाँगरको आधिकारिक व्यक्तिगत वेबसाइट — Official website of Hasta Bahadur Dangar',
+                    seoKeywords: 'हस्तबहादुर डाँगर, Hasta Bahadur Dangar, समाजसेवी, लेखक'
+                },
+                admin: { username: 'admin', password: 'admin123' },
+                _nextId: { article: 4, document: 3, video: 3, project: 2 }
+            };
+        }
+
+        // Init DB
+        function initDB() {
+            let data = DB.get('data', null);
+            if (!data) {
+                data = getDefaultData();
+                DB.set('data', data);
+            }
+            // ensure all keys
+            const def = getDefaultData();
+            for (const k in def) { if (!(k in data)) data[k] = def[k]; }
+            if (!data._nextId) data._nextId = { article: 4, document: 3, video: 3, project: 2 };
+            if (!data.categories) data.categories = ['समाज', 'शिक्षा', 'संस्कृति', 'प्रतिवेदन', 'समाजसेवा', 'नीति'];
+            if (!data.messages) data.messages = [];
+            if (!data.settings) data.settings = def.settings;
+            if (!data.admin) data.admin = { username: 'admin', password: 'admin123' };
+            DB.set('data', data);
+            return data;
+        }
+
+        function getData() { return DB.get('data', getDefaultData()); }
+
+        function saveData(data) { DB.set('data', data); }
+
+        function genId(type) {
+            const data = getData();
+            if (!data._nextId) data._nextId = { article: 1, document: 1, video: 1, project: 1 };
+            const id = data._nextId[type] || 1;
+            data._nextId[type] = id + 1;
+            saveData(data);
+            return type[0] + id + '_' + Date.now().toString(36);
+        }
+
+        function now() { return Date.now(); }
+
+        function slugify(str) {
+            return str.toString().toLowerCase().trim()
+                .replace(/\s+/g, '-')
+                .replace(/[^\w\-]/g, '')
+                .replace(/\-\-+/g, '-')
+                .replace(/^-+/, '')
+                .replace(/-+$/, '') || 'untitled';
+        }
+
+        // ============================================================
+        // ROUTING / NAVIGATION
+        // ============================================================
+        let currentPage = 'home';
+        let currentLang = 'ne';
+        const pageTitles = {
+            ne: { home: 'गृह', about: 'परिचय', articles: 'लेखहरू', documents: 'कागजातहरू', videos: 'भिडियोहरू',
+                gallery: 'ग्यालरी', contact: 'सम्पर्क', admin: 'व्यवस्थापन' },
+            en: { home: 'Home', about: 'About', articles: 'Articles', documents: 'Documents', videos: 'Videos',
+                gallery: 'Gallery', contact: 'Contact', admin: 'Admin' }
+        };
+
+        function navigate(page) {
+            // close mobile nav
+            document.getElementById('mobileNav').classList.remove('open');
+            document.getElementById('hamburger').classList.remove('open');
+
+            // hide all pages
+            document.querySelectorAll('.page-section').forEach(el => el.classList.remove('active'));
+            const target = document.getElementById('page-' + page);
+            if (target) target.classList.add('active');
+
+            // update nav links
+            document.querySelectorAll('[data-nav]').forEach(el => {
+                el.classList.toggle('active', el.dataset.nav === page);
+            });
+
+            currentPage = page;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // render content
+            if (page === 'home') renderHome();
+            if (page === 'articles') renderArticles();
+            if (page === 'documents') renderDocuments();
+            if (page === 'videos') renderVideos();
+            if (page === 'gallery') renderGallery();
+            if (page === 'admin') renderAdmin();
+            if (page === 'contact') updateContactStats();
+
+            // update title
+            const lang = currentLang;
+            const t = pageTitles[lang] || pageTitles.ne;
+            document.title = 'हस्तबहादुर डाँगर — ' + (t[page] || page);
+        }
+
+        // ============================================================
+        // LANGUAGE
+        // ============================================================
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('.lang-switch button').forEach(b => {
+                b.classList.toggle('active', b.dataset.lang === lang);
+            });
+            // re-render current page
+            navigate(currentPage);
+        }
+
+        // ============================================================
+        // RENDER: HOME
+        // ============================================================
+        function renderHome() {
+            const data = getData();
+            document.getElementById('statArticles').textContent = data.articles.length;
+            document.getElementById('statDocuments').textContent = data.documents.length;
+            document.getElementById('statVideos').textContent = data.videos.length;
+            document.getElementById('statProjects').textContent = data.projects.length;
+
+            // featured articles (latest 3)
+            const articles = [...data.articles].sort((a, b) => b.date - a.date).slice(0, 3);
+            const container = document.getElementById('featuredArticles');
+            container.innerHTML = articles.map(a => `
+                <div class="card" style="padding:16px;">
+                    <h4><a href="#" onclick="viewContent('article','${a.id}')">${a.title}</a></h4>
+                    <div class="meta">${new Date(a.date).toLocaleDateString()} · ${a.category || 'सामान्य'}</div>
+                    <div class="excerpt">${a.desc || ''}</div>
+                </div>
+            `).join('') || '<div class="card" style="padding:16px;color:var(--text-muted);">कुनै लेख छैन</div>';
+
+            // recent documents
+            const docs = [...data.documents].sort((a, b) => b.date - a.date).slice(0, 3);
+            const docContainer = document.getElementById('recentDocuments');
+            docContainer.innerHTML = docs.map(d => `
+                <div class="card" style="padding:16px;">
+                    <h4><a href="#" onclick="viewContent('document','${d.id}')">${d.title}</a></h4>
+                    <div class="meta">${new Date(d.date).toLocaleDateString()} · ${d.fileType || 'pdf'}</div>
+                </div>
+            `).join('') || '<div class="card" style="padding:16px;color:var(--text-muted);">कुनै कागजात छैन</div>';
+
+            // recent videos
+            const videos = [...data.videos].sort((a, b) => b.date - a.date).slice(0, 2);
+            const vidContainer = document.getElementById('recentVideos');
+            vidContainer.innerHTML = videos.map(v => `
+                <div class="card" style="padding:16px;">
+                    <h4><a href="#" onclick="viewContent('video','${v.id}')">${v.title}</a></h4>
+                    <div class="meta">${new Date(v.date).toLocaleDateString()}</div>
+                </div>
+            `).join('') || '<div class="card" style="padding:16px;color:var(--text-muted);">कुनै भिडियो छैन</div>';
+
+            // gallery preview
+            const galleryContainer = document.getElementById('recentGallery');
+            const galleryItems = data.articles.slice(0, 3).map(a => ({
+                title: a.title,
+                image: a.image || ''
+            }));
+            galleryContainer.innerHTML = galleryItems.map(g => `
+                <div class="gallery-item" onclick="openLightbox('${g.image || ''}','${g.title}')">
+                    ${g.image ? `<img src="${g.image}" alt="${g.title}" />` : '🖼️'}
+                    <div class="caption">${g.title}</div>
+                </div>
+            `).join('') || '<div class="gallery-item">🖼️</div>';
+        }
+
+        // ============================================================
+        // RENDER: ARTICLES
+        // ============================================================
+        let articlePage = 0;
+        const PAGE_SIZE = 6;
+
+        function renderArticles() {
+            const data = getData();
+            const articles = [...data.articles].sort((a, b) => b.date - a.date);
+            const total = articles.length;
+            const totalPages = Math.ceil(total / PAGE_SIZE) || 1;
+            if (articlePage >= totalPages) articlePage = totalPages - 1;
+            if (articlePage < 0) articlePage = 0;
+            const start = articlePage * PAGE_SIZE;
+            const pageItems = articles.slice(start, start + PAGE_SIZE);
+
+            const container = document.getElementById('articlesList');
+            container.innerHTML = pageItems.map(a => `
+                <div class="card">
+                    ${a.image ? `<div class="card-img"><img src="${a.image}" alt="${a.title}" loading="lazy" /></div>` : `<div class="card-img" style="font-size:3rem;">📄</div>`}
+                    <h3><a href="#" onclick="viewContent('article','${a.id}')">${a.title}</a></h3>
+                    <div class="meta">${new Date(a.date).toLocaleDateString()} · ${a.category || 'सामान्य'} · ${a.tags ? a.tags.map(t => `<span class="tag">${t}</span>`).join('') : ''}</div>
+                    <div class="excerpt">${a.desc || ''}</div>
+                </div>
+            `).join('') || '<div class="empty-state"><div class="icon">📭</div><h3>कुनै लेख छैन</h3></div>';
+
+            // pagination
+            const pag = document.getElementById('articlesPagination');
+            pag.innerHTML = `
+                <button onclick="articlePage--;renderArticles();" ${articlePage<=0?'disabled':''} class="btn btn-secondary btn-sm">← अघिल्लो</button>
+                <span style="color:var(--text-muted);font-size:0.9rem;">${articlePage+1} / ${totalPages}</span>
+                <button onclick="articlePage++;renderArticles();" ${articlePage>=totalPages-1?'disabled':''} class="btn btn-secondary btn-sm">पछिल्लो →</button>
+            `;
+        }
+
+        function filterArticles() {
+            const q = document.getElementById('articleSearchInput').value.trim().toLowerCase();
+            if (!q) { articlePage = 0;
+                renderArticles(); return; }
+            const data = getData();
+            const filtered = data.articles.filter(a =>
+                a.title.toLowerCase().includes(q) ||
+                (a.desc || '').toLowerCase().includes(q) ||
+                (a.content || '').toLowerCase().includes(q) ||
+                (a.category || '').toLowerCase().includes(q)
+            );
+            const container = document.getElementById('articlesList');
+            if (filtered.length === 0) {
+                container.innerHTML = '<div class="empty-state"><div class="icon">🔍</div><h3>केही फेला परेन</h3></div>';
+                document.getElementById('articlesPagination').innerHTML = '';
+                return;
+            }
+            // show filtered
+            container.innerHTML = filtered.slice(0, PAGE_SIZE).map(a => `
+                <div class="card">
+                    <h3><a href="#" onclick="viewContent('article','${a.id}')">${a.title}</a></h3>
+                    <div class="meta">${new Date(a.date).toLocaleDateString()} · ${a.category || 'सामान्य'}</div>
+                    <div class="excerpt">${a.desc || ''}</div>
+                </div>
+            `).join('');
+            document.getElementById('articlesPagination').innerHTML =
+                `<span style="color:var(--text-muted);font-size:0.9rem;">${filtered.length} परिणाम(हरू)</span>`;
+        }
+
+        // ============================================================
+        // RENDER: DOCUMENTS
+        // ============================================================
+        function renderDocuments() {
+            const data = getData();
+            const docs = [...data.documents].sort((a, b) => b.date - a.date);
+            const container = document.getElementById('documentsList');
+            container.innerHTML = docs.map(d => `
+                <div class="card">
+                    <div class="card-img" style="font-size:3rem;">📄</div>
+                    <h3><a href="#" onclick="viewContent('document','${d.id}')">${d.title}</a></h3>
+                    <div class="meta">${new Date(d.date).toLocaleDateString()} · ${d.fileType || 'pdf'} · ${d.fileSize || ''}</div>
+                    <div class="excerpt">${d.desc || ''}</div>
+                    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+                        <button onclick="viewContent('document','${d.id}')" class="btn btn-primary btn-sm">👁️ हेर्नुहोस्</button>
+                        <button onclick="downloadDoc('${d.id}')" class="btn btn-secondary btn-sm">⬇️ डाउनलोड</button>
+                    </div>
+                </div>
+            `).join('') || '<div class="empty-state"><div class="icon">📭</div><h3>कुनै कागजात छैन</h3></div>';
+        }
+
+        function downloadDoc(id) {
+            const data = getData();
+            const doc = data.documents.find(d => d.id === id);
+            if (doc && doc.file) {
+                alert('📥 डाउनलोड गर्दै: ' + doc.file + ' (' + (doc.fileSize || 'unknown') + ')');
+                // In real system, this would trigger a file download
+            } else {
+                alert('फाइल उपलब्ध छैन।');
+            }
+        }
+
+        // ============================================================
+        // RENDER: VIDEOS
+        // ============================================================
+        function renderVideos() {
+            const data = getData();
+            const videos = [...data.videos].sort((a, b) => b.date - a.date);
+            const container = document.getElementById('videosList');
+            container.innerHTML = videos.map(v => `
+                <div class="card">
+                    <div class="card-img" style="font-size:3rem;background:#1a1a2e;color:#fff;">▶️</div>
+                    <h3><a href="#" onclick="viewContent('video','${v.id}')">${v.title}</a></h3>
+                    <div class="meta">${new Date(v.date).toLocaleDateString()} · ${v.category || 'सामान्य'}</div>
+                    <div class="excerpt">${v.desc || ''}</div>
+                    <div style="margin-top:12px;">
+                        <button onclick="viewContent('video','${v.id}')" class="btn btn-primary btn-sm">▶️ हेर्नुहोस्</button>
+                    </div>
+                </div>
+            `).join('') || '<div class="empty-state"><div class="icon">🎬</div><h3>कुनै भिडियो छैन</h3></div>';
+        }
+
+        // ============================================================
+        // RENDER: GALLERY
+        // ============================================================
+        function renderGallery() {
+            const data = getData();
+            // Use articles + documents images as gallery
+            const items = [
+                ...data.articles.map(a => ({ title: a.title, image: a.image || '', type: 'article' })),
+                ...data.documents.map(d => ({ title: d.title, image: d.image || '', type: 'document' })),
+            ].filter(i => i.image);
+            const container = document.getElementById('galleryList');
+            if (items.length === 0) {
+                // fallback placeholders
+                const placeholders = ['📸', '🖼️', '📷', '🎨', '🖌️', '📸', '🖼️', '📷'];
+                container.innerHTML = placeholders.map(p =>
+                    `<div class="gallery-item" style="font-size:4rem;">${p}</div>`
+                ).join('');
+                return;
+            }
+            container.innerHTML = items.map(i => `
+                <div class="gallery-item" onclick="openLightbox('${i.image}','${i.title}')">
+                    <img src="${i.image}" alt="${i.title}" loading="lazy" />
+                    <div class="caption">${i.title}</div>
+                </div>
+            `).join('');
+        }
+
+        // ============================================================
+        // LIGHTBOX
+        // ============================================================
+        function openLightbox(src, title) {
+            if (!src) { alert('छवि उपलब्ध छैन'); return; }
+            const lb = document.getElementById('lightbox');
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            img.alt = title || '';
+            lb.classList.add('open');
+        }
+        document.getElementById('lightboxClose').addEventListener('click', () => {
+            document.getElementById('lightbox').classList.remove('open');
+        });
+        document.getElementById('lightbox').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) document.getElementById('lightbox').classList.remove('open');
+        });
+
+        // ============================================================
+        // VIEW CONTENT (popup / detail view)
+        // ============================================================
+        function viewContent(type, id) {
+            const data = getData();
+            let item = null;
+            if (type === 'article') item = data.articles.find(a => a.id === id);
+            else if (type === 'document') item = data.documents.find(d => d.id === id);
+            else if (type === 'video') item = data.videos.find(v => v.id === id);
+            else if (type === 'project') item = data.projects.find(p => p.id === id);
+            if (!item) { alert('सामग्री फेला परेन।'); return; }
+
+            let detail = `
+                <div style="position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);z-index:9998;display:flex;align-items:center;justify-content:center;padding:20px;" onclick="if(event.target===this)this.remove();">
+                    <div style="background:#fff;max-width:700px;width:100%;max-height:90vh;overflow-y:auto;border-radius:var(--radius);padding:32px;position:relative;">
+                        <button onclick="this.closest('div[style]').remove()" style="position:sticky;top:0;float:right;background:none;border:none;font-size:2rem;cursor:pointer;color:var(--text);">&times;</button>
+                        <h2 style="color:var(--primary);">${item.title}</h2>
+                        <div class="meta">${new Date(item.date).toLocaleDateString()} · ${item.category || 'सामान्य'}</div>
+                        ${item.image ? `<img src="${item.image}" alt="${item.title}" style="max-width:100%;border-radius:var(--radius-sm);margin:16px 0;" />` : ''}
+                        <div style="margin:16px 0;">${item.content || item.desc || ''}</div>
+                        ${item.videoUrl ? `<div style="position:relative;padding-bottom:56.25%;height:0;margin:16px 0;"><iframe src="${item.videoUrl}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:var(--radius-sm);" allowfullscreen></iframe></div>` : ''}
+                        ${item.file ? `<p style="background:var(--bg);padding:12px;border-radius:var(--radius-sm);">📄 ${item.file} (${item.fileSize || ''})</p>` : ''}
+                        ${item.tags ? `<div style="margin-top:12px;">${item.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>` : ''}
+                        <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;">
+                            <button onclick="this.closest('div[style]').remove()" class="btn btn-secondary btn-sm">बन्द गर्नुहोस्</button>
+                            ${item.file ? `<button onclick="downloadDoc('${item.id}')" class="btn btn-primary btn-sm">⬇️ डाउनलोड</button>` : ''}
+                        </div>
+                    </div>
+                </div>
+            `;
+            const div = document.createElement('div');
+            div.innerHTML = detail;
+            document.body.appendChild(div.firstElementChild);
+        }
+
+        // ============================================================
+        // CONTACT
+        // ============================================================
+        function updateContactStats() {
+            const data = getData();
+            document.getElementById('adminStatMessages').textContent = data.messages.length;
+        }
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const phone = document.getElementById('contactPhone').value.trim();
+            const subject = document.getElementById('contactSubject').value.trim();
+            const message = document.getElementById('contactMessage').value.trim();
+            if (!name || !email || !subject || !message) {
+                showToast('कृपया सबै आवश्यक फिल्ड भर्नुहोस्।', 'error');
+                return;
+            }
+            const data = getData();
+            if (!data.messages) data.messages = [];
+            data.messages.push({
+                id: 'msg_' + Date.now(),
+                name,
+                email,
+                phone,
+                subject,
+                message,
+                date: now(),
+                read: false
+            });
+            saveData(data);
+            showToast('✅ सन्देश पठाइयो। धन्यवाद!', 'success');
+            this.reset();
+            updateContactStats();
+        });
+
+        // ============================================================
+        // ADMIN
+        // ============================================================
+        let adminLoggedIn = false;
+
+        function renderAdmin() {
+            const loginDiv = document.getElementById('adminLogin');
+            const dashDiv = document.getElementById('adminDashboard');
+            if (adminLoggedIn) {
+                loginDiv.classList.add('hidden');
+                dashDiv.classList.remove('hidden');
+                updateAdminStats();
+                renderAdminContent();
+                renderCategories();
+                renderAdminMessages();
+            } else {
+                loginDiv.classList.remove('hidden');
+                dashDiv.classList.add('hidden');
+            }
+        }
+
+        document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const user = document.getElementById('adminUser').value.trim();
+            const pass = document.getElementById('adminPass').value.trim();
+            const data = getData();
+            if (data.admin && data.admin.username === user && data.admin.password === pass) {
+                adminLoggedIn = true;
+                showToast('✅ Login successful!', 'success');
+                renderAdmin();
+                navigate('admin');
+            } else {
+                showToast('❌ Invalid username or password.', 'error');
+            }
+        });
+
+        function adminLogout() {
+            adminLoggedIn = false;
+            showToast('Logged out.', 'success');
+            renderAdmin();
+            navigate('home');
+        }
+
+        function updateAdminStats() {
+            const data = getData();
+            document.getElementById('adminStatArticles').textContent = data.articles.length;
+            document.getElementById('adminStatDocuments').textContent = data.documents.length;
+            document.getElementById('adminStatVideos').textContent = data.videos.length;
+            document.getElementById('adminStatProjects').textContent = data.projects.length;
+            document.getElementById('adminStatMessages').textContent = (data.messages || []).length;
+        }
+
+        function changeAdminPassword() {
+            const newPass = prompt('नयाँ पासवर्ड प्रविष्ट गर्नुहोस्:');
+            if (newPass && newPass.length >= 4) {
+                const data = getData();
+                data.admin.password = newPass;
+                saveData(data);
+                showToast('✅ पासवर्ड परिवर्तन गरियो!', 'success');
+            } else if (newPass !== null) {
+                showToast('❌ पासवर्ड कम्तीमा ४ क्यारेक्टरको हुनुपर्छ।', 'error');
+            }
+        }
+
+        // ============================================================
+        // ADMIN TABS
+        // ============================================================
+        document.querySelectorAll('#adminTabs button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('#adminTabs button').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const tab = this.dataset.tab;
+                document.querySelectorAll('.admin-tab-content').forEach(el => el.classList.add('hidden'));
+                const target = document.getElementById('adminTab' + tab.charAt(0).toUpperCase() + tab.slice(1));
+                if (target) target.classList.remove('hidden');
+                if (tab === 'content') renderAdminContent();
+                if (tab === 'categories') renderCategories();
+                if (tab === 'messages') renderAdminMessages();
+            });
+        });
+
+        // ============================================================
+        // ADMIN: CONTENT TABLE
+        // ============================================================
+        function renderAdminContent() {
+            const type = document.getElementById('adminContentType').value;
+            const data = getData();
+            let items = [];
+            let typeLabel = 'लेख';
+            if (type === 'articles') { items = data.articles;
+                typeLabel = 'लेख'; } else if (type === 'documents') { items = data.documents;
+                typeLabel = 'कागजात'; } else if (type === 'videos') { items = data.videos;
+                typeLabel = 'भिडियो'; } else if (type === 'projects') { items = data.projects;
+                typeLabel = 'परियोजना'; }
+            document.getElementById('adminContentCount').textContent = items.length + ' entries';
+
+            const container = document.getElementById('adminContentTable');
+            if (items.length === 0) {
+                container.innerHTML = '<div class="empty-state"><div class="icon">📭</div><h3>कुनै सामग्री छैन</h3></div>';
+                return;
+            }
+            let html =
+                `<table class="admin-table"><thead><tr><th>शीर्षक</th><th>श्रेणी</th><th>मिति</th><th>कार्य</th></tr></thead><tbody>`;
+            items.slice(0, 20).forEach(item => {
+                html += `<tr>
+                    <td><strong>${item.title}</strong></td>
+                    <td>${item.category || '—'}</td>
+                    <td>${new Date(item.date).toLocaleDateString()}</td>
+                    <td class="actions">
+                        <button class="edit" onclick="editItem('${type}','${item.id}')">✏️</button>
+                        <button class="delete" onclick="deleteItem('${type}','${item.id}')">🗑️</button>
+                        <button class="view" onclick="viewContent('${type.slice(0,-1)}','${item.id}')">👁️</button>
+                    </td>
+                </tr>`;
+            });
+            html += '</tbody></table>';
+            if (items.length > 20) html +=
+                `<p style="color:var(--text-muted);font-size:0.8rem;margin-top:8px;">${items.length - 20} थप सामग्रीहरू...</p>`;
+            container.innerHTML = html;
+        }
+
+        function editItem(type, id) {
+            const data = getData();
+            let items = data[type] || [];
+            const item = items.find(i => i.id === id);
+            if (!item) { showToast('सामग्री फेला परेन।', 'error'); return; }
+            const newTitle = prompt('शीर्षक:', item.title);
+            if (newTitle !== null && newTitle.trim()) {
+                item.title = newTitle.trim();
+                item.slug = slugify(newTitle);
+                const newDesc = prompt('वर्णन:', item.desc || '');
+                if (newDesc !== null) item.desc = newDesc;
+                const newCat = prompt('श्रेणी:', item.category || '');
+                if (newCat !== null) item.category = newCat;
+                item.updated = now();
+                saveData(data);
+                showToast('✅ अद्यावधिक गरियो!', 'success');
+                renderAdminContent();
+                updateAdminStats();
+            }
+        }
+
+        function deleteItem(type, id) {
+            if (!confirm('के तपाईं यो सामग्री मेटाउन चाहनुहुन्छ?')) return;
+            const data = getData();
+            if (data[type]) {
+                data[type] = data[type].filter(i => i.id !== id);
+                saveData(data);
+                showToast('🗑️ मेटियो!', 'success');
+                renderAdminContent();
+                updateAdminStats();
+                // re-render home if on home
+                if (currentPage === 'home') renderHome();
+            }
+        }
+
+        // ============================================================
+        // ADMIN: ADD NEW
+        // ============================================================
+        document.getElementById('adminAddForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const title = document.getElementById('addTitle').value.trim();
+            const type = document.getElementById('addType').value;
+            const desc = document.getElementById('addDesc').value.trim();
+            const content = document.getElementById('addContent').value.trim();
+            const category = document.getElementById('addCategory').value.trim();
+            const tags = document.getElementById('addTags').value.split(',').map(s => s.trim()).filter(Boolean);
+            const image = document.getElementById('addImage').value.trim();
+            const seoTitle = document.getElementById('addSeoTitle').value.trim() || title;
+            const seoDesc = document.getElementById('addSeoDesc').value.trim() || desc;
+
+            if (!title) { showToast('शीर्षक आवश्यक छ।', 'error'); return; }
+
+            const data = getData();
+            const id = genId(type);
+            const newItem = {
+                id,
+                title,
+                slug: slugify(title),
+                desc: desc || title,
+                content: content || desc || title,
+                category: category || 'सामान्य',
+                tags: tags.length ? tags : [],
+                image,
+                type: type,
+                author: 'हस्तबहादुर डाँगर',
+                date: now(),
+                updated: now(),
+                seoTitle: seoTitle,
+                seoDesc: seoDesc
+            };
+
+            if (type === 'article') {
+                data.articles.push({ ...newItem, type: 'article' });
+            } else if (type === 'document') {
+                data.documents.push({ ...newItem, type: 'document', file: 'document.pdf', fileType: 'pdf',
+                    fileSize: '1.2 MB' });
+            } else if (type === 'video') {
+                data.videos.push({ ...newItem, type: 'video', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' });
+            } else if (type === 'project') {
+                data.projects.push({ ...newItem, type: 'project' });
+            }
+            saveData(data);
+            showToast('✅ थपियो!', 'success');
+            this.reset();
+            updateAdminStats();
+            renderAdminContent();
+            if (currentPage === 'home') renderHome();
+        });
+
+        // ============================================================
+        // ADMIN: CATEGORIES
+        // ============================================================
+        function renderCategories() {
+            const data = getData();
+            const container = document.getElementById('categoriesList');
+            const cats = data.categories || [];
+            container.innerHTML = cats.map(c =>
+                `<span class="badge" style="background:var(--primary);color:#fff;padding:6px 16px;font-size:0.9rem;border-radius:20px;display:inline-flex;align-items:center;gap:6px;">
+                    ${c}
+                    <button onclick="removeCategory('${c}')" style="background:none;border:none;color:#fff;cursor:pointer;font-size:1.1rem;">&times;</button>
+                </span>`
+            ).join('') || '<span style="color:var(--text-muted);">कुनै श्रेणी छैन</span>';
+        }
+
+        function addCategory() {
+            const input = document.getElementById('newCategoryInput');
+            const val = input.value.trim();
+            if (!val) { showToast('श्रेणी नाम प्रविष्ट गर्नुहोस्।', 'error'); return; }
+            const data = getData();
+            if (!data.categories) data.categories = [];
+            if (data.categories.includes(val)) { showToast('यो श्रेणी पहिले नै छ।', 'error'); return; }
+            data.categories.push(val);
+            saveData(data);
+            input.value = '';
+            renderCategories();
+            showToast('✅ श्रेणी थपियो!', 'success');
+        }
+
+        function removeCategory(cat) {
+            if (!confirm(`"${cat}" मेटाउनुहोस्?`)) return;
+            const data = getData();
+            data.categories = (data.categories || []).filter(c => c !== cat);
+            saveData(data);
+            renderCategories();
+            showToast('🗑️ मेटियो!', 'success');
+        }
+
+        // ============================================================
+        // ADMIN: MESSAGES
+        // ============================================================
+        function renderAdminMessages() {
+            const data = getData();
+            const msgs = data.messages || [];
+            const container = document.getElementById('adminMessagesList');
+            if (msgs.length === 0) {
+                container.innerHTML = '<div class="empty-state"><div class="icon">💬</div><h3>कुनै सन्देश छैन</h3></div>';
+                return;
+            }
+            container.innerHTML = msgs.slice().reverse().map(m => `
+                <div class="card" style="padding:16px;margin-bottom:8px;">
+                    <div class="flex items-center justify-between flex-wrap gap-8">
+                        <strong>${m.name}</strong>
+                        <span style="color:var(--text-muted);font-size:0.8rem;">${new Date(m.date).toLocaleString()}</span>
+                    </div>
+                    <div style="font-size:0.9rem;color:var(--text-light);">${m.email} ${m.phone ? '· '+m.phone : ''}</div>
+                    <div style="font-weight:600;margin-top:4px;">${m.subject}</div>
+                    <div style="margin-top:4px;">${m.message}</div>
+                    <button onclick="deleteMessage('${m.id}')" class="btn btn-danger btn-sm" style="margin-top:8px;">🗑️ मेट्नुहोस्</button>
+                </div>
+            `).join('');
+        }
+
+        function deleteMessage(id) {
+            if (!confirm('सन्देश मेटाउनुहोस्?')) return;
+            const data = getData();
+            data.messages = (data.messages || []).filter(m => m.id !== id);
+            saveData(data);
+            renderAdminMessages();
+            updateAdminStats();
+            showToast('🗑️ मेटियो!', 'success');
+        }
+
+        // ============================================================
+        // ADMIN: SEO
+        // ============================================================
+        document.getElementById('seoSettingsForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const data = getData();
+            data.settings.seoTitle = document.getElementById('seoSiteTitle').value.trim();
+            data.settings.seoDesc = document.getElementById('seoMetaDesc').value.trim();
+            data.settings.seoKeywords = document.getElementById('seoKeywords').value.trim();
+            saveData(data);
+            showToast('✅ SEO अद्यावधिक गरियो!', 'success');
+        });
+
+        function generateSitemap() {
+            const data = getData();
+            const baseUrl = 'https://hastabahadurdangar.com';
+            const pages = ['', 'about', 'articles', 'documents', 'videos', 'gallery', 'contact'];
+            let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
+            xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+            pages.forEach(p => {
+                xml += `  <url>\n    <loc>${baseUrl}/${p}</loc>\n    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>\n    <priority>${p === '' ? '1.0' : '0.8'}</priority>\n  </url>\n`;
+            });
+            data.articles.forEach(a => {
+                xml +=
+                    `  <url>\n    <loc>${baseUrl}/articles/${a.slug}</loc>\n    <lastmod>${new Date(a.updated || a.date).toISOString().split('T')[0]}</lastmod>\n    <priority>0.7</priority>\n  </url>\n`;
+            });
+            data.documents.forEach(d => {
+                xml +=
+                    `  <url>\n    <loc>${baseUrl}/documents/${d.slug}</loc>\n    <lastmod>${new Date(d.updated || d.date).toISOString().split('T')[0]}</lastmod>\n    <priority>0.6</priority>\n  </url>\n`;
+            });
+            data.videos.forEach(v => {
+                xml +=
+                    `  <url>\n    <loc>${baseUrl}/videos/${v.slug}</loc>\n    <lastmod>${new Date(v.updated || v.date).toISOString().split('T')[0]}</lastmod>\n    <priority>0.6</priority>\n  </url>\n`;
+            });
+            xml += '</urlset>';
+            document.getElementById('sitemapOutput').textContent = xml;
+            showToast('✅ Sitemap generated!', 'success');
+        }
+
+        // ============================================================
+        // ADMIN: SETTINGS
+        // ============================================================
+        document.getElementById('siteSettingsForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const data = getData();
+            data.settings.siteName = document.getElementById('siteName').value.trim();
+            data.settings.siteNameEn = document.getElementById('siteNameEn').value.trim();
+            data.settings.footer = document.getElementById('siteFooter').value.trim();
+            saveData(data);
+            document.getElementById('footerCopyright').textContent = data.settings.footer;
+            showToast('✅ सेटिङ्ग अद्यावधिक गरियो!', 'success');
+        });
+
+        // ============================================================
+        // BACKUP
+        // ============================================================
+        function exportBackup() {
+            const data = getData();
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'hbd_backup_' + new Date().toISOString().split('T')[0] + '.json';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('✅ Backup exported!', 'success');
+        }
+
+        function importBackup(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+                    if (data.articles && data.documents && data.videos) {
+                        saveData(data);
+                        showToast('✅ Backup imported successfully!', 'success');
+                        location.reload();
+                    } else {
+                        showToast('❌ Invalid backup file.', 'error');
+                    }
+                } catch (err) {
+                    showToast('❌ Error reading backup.', 'error');
+                }
+            };
+            reader.readAsText(file);
+            event.target.value = '';
+        }
+
+        // ============================================================
+        // LEGAL PAGES (popup)
+        // ============================================================
+        function showLegal(page) {
+            const content = {
+                privacy: 'गोपनीयता नीति — यो वेबसाइटले व्यक्तिगत डेटाको सुरक्षा गर्छ। कुनै पनि व्यक्तिगत जानकारी तपाईंको सहमति बिना तेस्रो पक्षलाई दिइने छैन।',
+                terms: 'नियम र सर्तहरू — यो वेबसाइटको प्रयोग गर्दा सबै नियमहरू पालना गर्नु पर्छ। सबै सामग्रीहरू स्वामित्वमा रहेका छन्।',
+                disclaimer: 'अस्वीकरण — यो वेबसाइटमा प्रस्तुत सबै जानकारीहरू शैक्षिक र सूचनात्मक उद्देश्यका लागि मात्र हुन्।',
+                cookies: 'कुकी नीति — यो वेबसाइटले अनुभव सुधार गर्न कुकीहरू प्रयोग गर्छ। तपाईं कुकी सेटिङहरू आफ्नो ब्राउजरमा व्यवस्थापन गर्न सक्नुहुन्छ।',
+                sitemap: 'साइट नक्सा — सबै पृष्ठहरूको सूची निम्न छ:\nगृह · परिचय · लेखहरू · कागजातहरू · भिडियोहरू · ग्यालरी · सम्पर्क · व्यवस्थापन'
+            };
+            const text = content[page] || 'जानकारी उपलब्ध छैन।';
+            alert('📄 ' + (page.charAt(0).toUpperCase() + page.slice(1)) + '\n\n' + text);
+        }
+
+        // ============================================================
+        // TOAST
+        // ============================================================
+        function showToast(msg, type) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.className = 'toast' + (type === 'error' ? ' error' : type === 'success' ? ' success' : '');
+            toast.classList.add('show');
+            clearTimeout(toast._timer);
+            toast._timer = setTimeout(() => toast.classList.remove('show'), 3500);
+        }
+
+        // ============================================================
+        // HAMBURGER
+        // ============================================================
+        document.getElementById('hamburger').addEventListener('click', function() {
+            this.classList.toggle('open');
+            document.getElementById('mobileNav').classList.toggle('open');
+        });
+
+        // ============================================================
+        // NAVIGATION EVENTS
+        // ============================================================
+        document.querySelectorAll('[data-nav]').forEach(el => {
+            el.addEventListener('click', function(e) {
+                e.preventDefault();
+                const page = this.dataset.nav;
+                if (page === 'admin' && !adminLoggedIn) {
+                    navigate('admin');
+                    return;
+                }
+                navigate(page);
+            });
+        });
+
+        // ============================================================
+        // LANGUAGE SWITCH
+        // ============================================================
+        document.querySelectorAll('.lang-switch button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                setLanguage(this.dataset.lang);
+            });
+        });
+
+        // ============================================================
+        // HEADER SCROLL
+        // ============================================================
+        window.addEventListener('scroll', function() {
+            document.getElementById('mainHeader').classList.toggle('scrolled', window.scrollY > 20);
+        });
+
+        // ============================================================
+        // KEYBOARD SHORTCUTS
+        // ============================================================
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                document.getElementById('lightbox').classList.remove('open');
+                const modal = document.querySelector('div[style*="position:fixed"][style*="z-index:9998"]');
+                if (modal) modal.remove();
+            }
+        });
+
+        // ============================================================
+        // INIT
+        // ============================================================
+        initDB();
+        // Load settings
+        const data = getData();
+        if (data.settings) {
+            document.getElementById('siteName').value = data.settings.siteName || '';
+            document.getElementById('siteNameEn').value = data.settings.siteNameEn || '';
+            document.getElementById('siteFooter').value = data.settings.footer || '';
+            document.getElementById('seoSiteTitle').value = data.settings.seoTitle || '';
+            document.getElementById('seoMetaDesc').value = data.settings.seoDesc || '';
+            document.getElementById('seoKeywords').value = data.settings.seoKeywords || '';
+            document.getElementById('footerCopyright').textContent = data.settings.footer || '';
+        }
+        navigate('home');
+
+        // Auto-login for demo (remove in production)
+        // adminLoggedIn = true;
+
+        console.log('✅ हस्तबहादुर डाँगर — Website Loaded');
+        console.log('📦 Data:', getData());
+        console.log('🔑 Admin: admin / admin123');
+        console.log('📄 ' + getData().articles.length + ' articles, ' + getData().documents.length + ' documents, ' + getData()
+            .videos.length + ' videos');
+
+        // Expose for debugging
+        window.__hbd = { getData, saveData, navigate, showToast };
+    </script>
+
+</body>
+</html>
